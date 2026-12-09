@@ -222,4 +222,5 @@ Feedstock Maintainers
 * [@ocefpaf](https://github.com/ocefpaf/)
 * [@pelson](https://github.com/pelson/)
 * [@rhattersley](https://github.com/rhattersley/)
+* [@velonica0](https://github.com/velonica0/)
 
