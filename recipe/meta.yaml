@@ -9,8 +9,6 @@ source:
   sha256: 4fc30d71e00416f0b4884994f1db9db2901f03603f8e69d92dd46fa018d998d7
   patches:
     - osx_cross_compile_configure_sdkroot.patch  # [osx and build_platform != target_platform]
-    # Backport from texinfo 7.3: full termcap prototypes (C23 / GCC 15)
-    - terminal-c23-prototypes.patch
 
 build:
   number: 0
